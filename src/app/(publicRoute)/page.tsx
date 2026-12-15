@@ -1,5 +1,6 @@
 import About from "@/components/public/about/About";
 import Hero from "@/components/public/hero/Hero";
+import ProductSection from "@/components/public/product/ProductSsection";
 import Footer from "@/components/public/shared/Footer";
 import Navbar from "@/components/public/shared/navbar";
 import StoreCTA from "@/components/public/store-cta/StoreCta";
@@ -15,6 +16,7 @@ export default function Home() {
       <Hero />
       <About />
       <StoreLocation />
+      <ProductSection />
       <WhyChooseUs />
       <VapingGuides />
       <StoreCTA />

@@ -1,0 +1,196 @@
+{
+  "categories": [
+    {
+      "id": "disposable",
+      "name": "Disposable",
+      "description": "Product listings in the Disposable category.",
+      "viewAllUrl": "https://wellvapeuae.com/disposable-vapes/",
+      "products": [
+        {
+          "id": "waka-blade-50000-puffs",
+          "name": "Waka Blade 50000 Puffs",
+          "category": "Disposable",
+          "price": 60,
+          "productUrl": "https://wellvapeuae.com/product/waka-blade-50000-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/WakaBlade50000PuffsDisposableVape.jpg"
+        },
+        {
+          "id": "iget-bar-pro-10000-puffs",
+          "name": "IGET Bar Pro 10000 Puffs",
+          "category": "Disposable",
+          "price": 50,
+          "productUrl": "https://wellvapeuae.com/product/iget-bar-pro-10000-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/12/IGET-Bar-Pro-10000-Puffs-.jpg"
+        },
+        {
+          "id": "hqd-cuvie-plus-2-0-9000-puffs",
+          "name": "HQD Cuvie Plus 2.0 9000 Puffs",
+          "category": "Disposable",
+          "price": 55,
+          "productUrl": "https://wellvapeuae.com/product/hqd-cuvie-plus-2-0-9000-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/HQD-Cuvie-Plus-2.0-Disposable-Vape-9000-Puffs.webp"
+        },
+        {
+          "id": "geek-bar-pce-40000-puffs-50mg",
+          "name": "Geek Bar PCE 40000 Puffs 50mg Disposable Vape",
+          "category": "Disposable",
+          "price": 55,
+          "productUrl": "https://wellvapeuae.com/product/geek-bar-pce-40000-puffs-50mg-disposable-vape/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/GeekBarPCE40000Puffs50mgDisposableVape.jpg"
+        },
+        {
+          "id": "ignite-v155-ultra-slim-15500-puffs",
+          "name": "Ignite V155 Ultra Slim 15,500 Puffs",
+          "category": "Disposable",
+          "price": 49,
+          "productUrl": "https://wellvapeuae.com/product/ignite-v155-ultra-slim-15500-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/IgniteV155UltraSlimDisposableVape.jpg"
+        },
+        {
+          "id": "elf-bar-bc10000-disposable-vape",
+          "name": "Elf Bar BC10000 Disposable Vape",
+          "category": "Disposable",
+          "price": 40,
+          "productUrl": "https://wellvapeuae.com/product/elf-bar-bc10000-disposable-vape/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/ElfBarBC10000Disposable_e23ab005-644f-444b-9740-5fdd05fc43cd.jpg"
+        },
+        {
+          "id": "vapes-bar-ghost-pro-3500-puffs",
+          "name": "Vapes Bar Ghost Pro 3500 Puffs",
+          "category": "Disposable",
+          "price": 35,
+          "productUrl": "https://wellvapeuae.com/product/vapes-bar-ghost-pro-3500-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/VapesBarGhostPro3500Puffs.jpg"
+        },
+        {
+          "id": "nasty-bolt-hyperbeast-50k-puffs",
+          "name": "Nasty Bolt Hyperbeast 50k puffs",
+          "category": "Disposable",
+          "price": 45,
+          "productUrl": "https://wellvapeuae.com/product/nasty-bolt-hyperbeast-50k-puffs/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/NastyBoltHyperbeast50kpuffs.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pod-kit",
+      "name": "Pod Kit",
+      "description": "Product listings in the Pod Kit category.",
+      "viewAllUrl": "https://wellvapeuae.com/vape-categories/",
+      "products": [
+        {
+          "id": "vaporesso-xros-pro-2-pod-kit",
+          "name": "Vaporesso XROS Pro 2 Pod Kit",
+          "category": "Pod Kit",
+          "price": 129,
+          "productUrl": "https://wellvapeuae.com/product/vaporesso-xros-pro-2-pod-kit/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/VaporessoXROSPro2PodKit.jpg"
+        },
+        {
+          "id": "oxva-nexlim-pod-system-kit",
+          "name": "OXVA NeXLIM Pod System Kit",
+          "category": "Pod Kit",
+          "price": 120,
+          "productUrl": "https://wellvapeuae.com/product/oxva-nexlim-pod-system-kit/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/OXVANeXLIMPodKitDevice.jpg"
+        },
+        {
+          "id": "vaporesso-xros-4-nano-pod-kit",
+          "name": "Vaporesso XROS 4 Nano Pod Kit",
+          "category": "Pod Kit",
+          "price": 120,
+          "productUrl": "https://wellvapeuae.com/product/vaporesso-xros-4-nano-pod-kit/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/VaporessoXros4NanoPodSystem.jpg"
+        },
+        {
+          "id": "relx-infinity-2-device",
+          "name": "RELX Infinity 2 Device",
+          "category": "Pod Kit",
+          "price": 180,
+          "productUrl": "https://wellvapeuae.com/product/relx-infinity-2-device/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/RELXInfinity2Device.jpg"
+        }
+      ]
+    },
+    {
+      "id": "e-liquid",
+      "name": "E-liquid",
+      "description": "Product listings in the E-liquid category.",
+      "viewAllUrl": "https://wellvapeuae.com/e-liquids/",
+      "products": [
+        {
+          "id": "bar-juice-30ml-salt-nic",
+          "name": "Bar Juice 30ml Salt Nic",
+          "category": "E-liquid",
+          "price": 40,
+          "productUrl": "https://wellvapeuae.com/product/bar-juice-30ml-salt-nic/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/BarJuice5000SaltnicE-LIQUID.jpg"
+        },
+        {
+          "id": "vgod-saltnic-30ml",
+          "name": "VGOD Saltnic 30ml",
+          "category": "E-liquid",
+          "price": 30,
+          "productUrl": "https://wellvapeuae.com/product/vgod-saltnic-30ml/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/VGODSaltnic30ml.jpg"
+        },
+        {
+          "id": "pod-salt-origin-30ml",
+          "name": "Pod Salt Origin 30ml",
+          "category": "E-liquid",
+          "price": 39,
+          "productUrl": "https://wellvapeuae.com/product/pod-salt-origin-30ml/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/PodSaltOrigin30ml.jpg"
+        },
+        {
+          "id": "tokyo-e-liquid-30ml",
+          "name": "Tokyo e-liquid 30ml",
+          "category": "E-liquid",
+          "price": 30,
+          "productUrl": "https://wellvapeuae.com/product/tokyo-e-liquid-30ml/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/TokyoE-juiceClassic30ml.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nicotine-pouches",
+      "name": "Nicotine Pouches",
+      "description": "Product listings in the Nicotine Pouches category.",
+      "viewAllUrl": "https://wellvapeuae.com/nicotine-pouches/",
+      "products": [
+        {
+          "id": "clew-nicotine-pouches",
+          "name": "CLEW Nicotine Pouches",
+          "category": "Nicotine Pouches",
+          "price": 135,
+          "productUrl": "https://wellvapeuae.com/product/clew-nicotine-pouches/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/CLEWNicotinePouches.jpg"
+        },
+        {
+          "id": "zar-nicotine-airpouch",
+          "name": "Zar Nicotine Airpouch",
+          "category": "Nicotine Pouches",
+          "price": 145,
+          "productUrl": "https://wellvapeuae.com/product/zar-nicotine-airpouch/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/ZarNicotineAirPouch.jpg"
+        },
+        {
+          "id": "pablo-nicotine-pouches",
+          "name": "Pablo Nicotine Pouches",
+          "category": "Nicotine Pouches",
+          "price": 125,
+          "productUrl": "https://wellvapeuae.com/product/pablo-nicotine-pouches/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/PabloNicotinePouches.jpg"
+        },
+        {
+          "id": "velo-nicotine-pouches",
+          "name": "Velo Nicotine Pouches",
+          "category": "Nicotine Pouches",
+          "price": 150,
+          "productUrl": "https://wellvapeuae.com/product/velo-nicotine-pouches/",
+          "image": "https://wellvapeuae.com/wp-content/uploads/2026/11/Velonicotinepouches.jpg"
+        }
+      ]
+    }
+  ]
+}
