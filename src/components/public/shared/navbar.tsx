@@ -29,9 +29,9 @@ export default function Navbar() {
       <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-10">
 
         {/* Logo */}
-        <Link href="#home" className="flex shrink-0 items-center gap-2">
+        <Link href="/" className="flex shrink-0 items-center gap-2">
           <Image
-            src="/images/well-vape-logo.png"
+            src="/images/well-vape-logo.webp"
             alt="Well Vape Logo"
             width={155}
             height={45}
