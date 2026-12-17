@@ -39,7 +39,7 @@ export default function Hero() {
     >
       {/* Background Image */}
       <Image
-        src="/images/hero-products.webp"
+        src="/images/hero-products1.webp"
         alt="Well Vape product collection"
         fill
         priority

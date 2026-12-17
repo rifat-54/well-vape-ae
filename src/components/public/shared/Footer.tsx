@@ -13,6 +13,7 @@ import {
   SiFacebook,
   SiYoutube,
 } from "react-icons/si";
+import Image from "next/image";
 
 const STORE_URL = "https://wellvapeuae.com/";
 
@@ -37,16 +38,19 @@ export default function Footer() {
 
             <Link href="/" className="mb-4 inline-flex w-fit items-center gap-2">
 
-              {/* Brand Mark */}
-              <span className="flex size-9 items-center justify-center rounded-lg bg-[#E6791E] text-sm font-black text-white">
-                WV
-              </span>
+        {/* Logo */}
+        
+          <Image
+            src="/images/well-vape-logo.webp"
+            alt="Well Vape Logo"
+            width={155}
+            height={45}
+            priority
+            className="h-auto w-[125px] sm:w-[150px]"
+          />
+        </Link>
 
-              <span className="text-xl font-extrabold tracking-tight">
-                Well <span className="text-[#E6791E]">Vape</span>
-              </span>
-
-            </Link>
+            
 
             <p className="max-w-[280px] text-sm leading-6 text-gray-400">
               Your local vape store in Ajman, UAE. Offering authentic
@@ -158,8 +162,8 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.instagram.com/"
-                
+                href="https://www.instagram.com/wellvapeuae"
+                target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="transition-colors hover:text-[#E6791E]"
@@ -168,8 +172,8 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.facebook.com/"
-                
+                href="https://www.facebook.com/wellvapeuae"
+                target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="transition-colors hover:text-[#E6791E]"
@@ -178,8 +182,8 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.youtube.com/"
-                
+                href="https://www.youtube.com/@wellvapeuae"
+                target="_blank"
                 rel="noopener noreferrer"
                 aria-label="YouTube"
                 className="transition-colors hover:text-[#E6791E]"
