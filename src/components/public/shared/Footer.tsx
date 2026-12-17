@@ -77,7 +77,7 @@ export default function Footer() {
             {/* WhatsApp */}
             <a
               href={WHATSAPP_URL}
-              target="_blank"
+              
               rel="noopener noreferrer"
               className="mt-5 flex w-fit items-center gap-3 transition-colors hover:text-[#E6791E]"
             >
@@ -124,7 +124,7 @@ export default function Footer() {
 
             <a
               href={STORE_URL}
-              target="_blank"
+              
               rel="noopener noreferrer"
               className="flex items-start gap-3 transition-colors hover:text-[#E6791E]"
             >
@@ -149,7 +149,7 @@ export default function Footer() {
 
               <a
                 href={WHATSAPP_URL}
-                target="_blank"
+                
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
                 className="transition-colors hover:text-[#E6791E]"
@@ -159,7 +159,7 @@ export default function Footer() {
 
               <a
                 href="https://www.instagram.com/"
-                target="_blank"
+                
                 rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="transition-colors hover:text-[#E6791E]"
@@ -169,7 +169,7 @@ export default function Footer() {
 
               <a
                 href="https://www.facebook.com/"
-                target="_blank"
+                
                 rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="transition-colors hover:text-[#E6791E]"
@@ -179,7 +179,7 @@ export default function Footer() {
 
               <a
                 href="https://www.youtube.com/"
-                target="_blank"
+                
                 rel="noopener noreferrer"
                 aria-label="YouTube"
                 className="transition-colors hover:text-[#E6791E]"
@@ -206,7 +206,7 @@ export default function Footer() {
               <a
                 key={link.name}
                 href={link.href}
-                target="_blank"
+                
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-[#E6791E]"
               >

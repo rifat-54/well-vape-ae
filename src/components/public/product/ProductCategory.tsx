@@ -33,7 +33,7 @@ export default function ProductCategory({
         {/* View All */}
         <Link
           href={category.viewAllUrl}
-          target="_blank"
+          
           rel="noopener noreferrer"
           className="inline-flex w-fit shrink-0 items-center gap-2 rounded-lg border border-[#E6791E] px-4 py-2.5 text-sm font-bold text-[#E6791E] transition-all hover:bg-[#E6791E] hover:text-white"
         >

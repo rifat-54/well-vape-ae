@@ -89,7 +89,7 @@ export default function StoreLocation() {
           {/* Google Maps Button */}
           <a
             href={MAPS_URL}
-            target="_blank"
+            
             rel="noopener noreferrer"
             className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#E6791E] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#E06F0C] sm:w-fit lg:w-full"
           >

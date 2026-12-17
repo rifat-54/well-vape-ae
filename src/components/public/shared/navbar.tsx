@@ -63,7 +63,7 @@ export default function Navbar() {
             asChild
             className="h-10 rounded-lg bg-[#E6791E] px-5 font-semibold text-white hover:bg-[#E06F0C]"
           >
-            <a href={STORE_URL} target="_blank" rel="noopener noreferrer">
+            <a href={STORE_URL}  rel="noopener noreferrer">
               <ShoppingCart className="mr-2 size-4" />
               Visit Our Online Store
               <ArrowUpRight className="ml-2 size-4" />
@@ -110,7 +110,7 @@ export default function Navbar() {
                 asChild
                 className="w-full bg-[#E6791E] text-white hover:bg-[#E06F0C]"
               >
-                <a href={STORE_URL} target="_blank" rel="noopener noreferrer">
+                <a href={STORE_URL}  rel="noopener noreferrer">
                   <ShoppingCart className="mr-2 size-4" />
                   Visit Online Store
                   <ArrowUpRight className="ml-2 size-4" />

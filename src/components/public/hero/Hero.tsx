@@ -103,7 +103,7 @@ export default function Hero() {
             >
               <a
                 href={STORE_URL}
-                target="_blank"
+                
                 rel="noopener noreferrer"
               >
                 Shop at wellvapeuae.com

@@ -15,7 +15,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       {/* Product Image */}
       <a
         href={product.productUrl}
-        target="_blank"
+        
         rel="noopener noreferrer"
         className="relative block aspect-square overflow-hidden bg-[#F8F8F8] p-3 sm:p-4"
       >
@@ -42,7 +42,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         </h3>
 
         {/* Price */}
-        <div className="mt-3">
+        <div className="">
           <p className="text-lg font-extrabold text-[#111827]">
             {CURRENCY} {product.price.toFixed(2)}
           </p>
@@ -51,7 +51,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         {/* Buy Button */}
         <a
           href={product.productUrl}
-          target="_blank"
+          
           rel="noopener noreferrer"
           className="mt-4 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-lg bg-[#E6791E] px-3 py-2 text-xs font-bold text-white transition-all hover:bg-[#E06F0C] sm:text-sm"
         >
