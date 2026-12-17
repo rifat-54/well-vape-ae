@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -35,60 +36,81 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-[580px] w-full items-center overflow-hidden bg-[#121212] text-white sm:min-h-[620px] lg:min-h-[650px]"
+      className="relative isolate w-full overflow-hidden bg-[#121212] text-white"
     >
-      {/* Background Image */}
+      {/* =================================
+          DESKTOP BACKGROUND IMAGE
+      ================================= */}
       <Image
-        src="/images/hero-products1.webp"
+        src="/images/hero-desktop.webp"
         alt="Well Vape product collection"
         fill
         priority
         sizes="100vw"
-        className="absolute inset-0 -z-20 object-cover object-center"
+        className="absolute inset-0 -z-20 hidden object-cover object-center md:block"
       />
 
-      {/* LEFT SIDE SHADOW ONLY */}
+      {/* Desktop Overlay */}
       <div
-        className="pointer-events-none absolute inset-0 -z-10"
+        className="pointer-events-none absolute inset-0 -z-10 hidden md:block"
         style={{
           background:
             "linear-gradient(90deg, #101010 0%, rgba(16,16,16,0.98) 22%, rgba(16,16,16,0.85) 32%, rgba(16,16,16,0.45) 42%, rgba(16,16,16,0.12) 47%, transparent 52%)",
         }}
       />
 
-      {/* Hero Content */}
-      <div className="relative z-10 mx-auto w-full max-w-[1700px] px-5 py-16 sm:px-8 lg:px-12 xl:px-16">
+      {/* =================================
+          MOBILE IMAGE
+      ================================= */}
+      <div className="relative aspect-[4/3] w-full overflow-hidden md:hidden">
+        <Image
+          src="/images/hero-mobile.webp"
+          alt="Well Vape product collection"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_72%]"
+        />
+
+        {/* Bottom gradient to blend into content */}
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#121212] to-transparent" />
+      </div>
+
+      {/* =================================
+          HERO CONTENT
+      ================================= */}
+      <div className="relative z-10 mx-auto w-full max-w-[1700px] px-5 pb-10 pt-2 md:px-8 md:py-24 lg:px-12 xl:px-16">
 
         <div className="max-w-[650px]">
 
           {/* Eyebrow */}
-          <p className="mb-4 text-xs font-bold uppercase tracking-[2.5px] text-gray-300 sm:text-sm">
+          <p className="mb-3 text-[10px] font-bold uppercase tracking-[2px] text-gray-300 sm:text-sm sm:tracking-[2.5px]">
             The Official Site of Well Vape
           </p>
 
           {/* Heading */}
-          <h1 className="text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
             Well Vape
           </h1>
 
           {/* Subtitle */}
-          <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#E6791E] sm:text-4xl lg:text-[44px]">
+          <h2 className="mt-2 text-2xl font-extrabold leading-tight text-[#E6791E] sm:text-3xl md:mt-3 md:text-4xl lg:text-[44px]">
             Your Vape Store in Ajman
           </h2>
 
           {/* Description */}
-          <p className="mt-6 max-w-[510px] text-sm leading-7 text-gray-200 sm:text-base">
+          <p className="mt-4 max-w-[510px] text-[13px] leading-6 text-gray-200 sm:text-base sm:leading-7 md:mt-6">
             A trusted vape store in Ajman offering a wide range of
             authentic vape devices, disposable vapes, pod kits,
             e-liquids and accessories from leading global brands.
           </p>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
+          <div className="mt-6 flex w-full flex-col gap-3 min-[420px]:flex-row md:mt-8">
 
             <Button
               asChild
-              className="h-12 rounded-lg bg-[#E6791E] px-6 font-bold text-white transition-all hover:bg-[#E06F0C]"
+              className="h-12 w-full rounded-lg bg-[#E6791E] px-5 text-sm font-bold text-white hover:bg-[#E06F0C] min-[420px]:w-auto md:px-6"
             >
               <Link href="#products">
                 Explore Our Products
@@ -99,22 +121,22 @@ export default function Hero() {
             <Button
               asChild
               variant="outline"
-              className="h-12 rounded-lg border-white/40 bg-transparent px-6 font-semibold text-white hover:border-[#E6791E] hover:bg-white/10 hover:text-white"
+              className="h-12 w-full rounded-lg border-white/40 bg-transparent px-5 text-sm font-semibold text-white hover:border-[#E6791E] hover:bg-white/10 hover:text-white min-[420px]:w-auto md:px-6"
             >
               <a
                 href={STORE_URL}
-                
+                target="_blank"
                 rel="noopener noreferrer"
               >
                 Shop at wellvapeuae.com
-                <ArrowUpRight className="ml-2 size-4" />
+                <ArrowUpRight className="ml-2 size-4 shrink-0" />
               </a>
             </Button>
 
           </div>
 
           {/* Features */}
-          <div className="mt-10 grid max-w-[490px] grid-cols-3 gap-3 border-t border-white/20 pt-6 sm:gap-5">
+          <div className="mt-8 grid max-w-[490px] grid-cols-3 gap-2 border-t border-white/20 pt-5 sm:gap-5 md:mt-10 md:pt-6">
 
             {features.map((feature) => {
               const Icon = feature.icon;
@@ -122,16 +144,16 @@ export default function Hero() {
               return (
                 <div
                   key={feature.title}
-                  className="flex items-center gap-2 sm:gap-3"
+                  className="flex items-center gap-1.5 sm:gap-3"
                 >
-                  <Icon className="size-6 shrink-0 text-[#E6791E] sm:size-7" />
+                  <Icon className="size-5 shrink-0 text-[#E6791E] sm:size-7" />
 
                   <div>
-                    <p className="text-[11px] font-bold sm:text-sm">
+                    <p className="text-[10px] font-bold sm:text-sm">
                       {feature.title}
                     </p>
 
-                    <p className="text-[10px] text-gray-300 sm:text-xs">
+                    <p className="text-[9px] leading-4 text-gray-300 sm:text-xs">
                       {feature.description}
                     </p>
                   </div>
