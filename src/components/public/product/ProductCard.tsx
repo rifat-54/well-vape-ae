@@ -43,9 +43,9 @@ export default function ProductCard({ product }: ProductCardProps) {
         </h3>
 
         {/* Price */}
-        <p className="mt-1 text-sm font-extrabold text-[#111827] sm:mt-2 sm:text-lg">
+        {/* <p className="mt-1 text-sm font-extrabold text-[#111827] sm:mt-2 sm:text-lg">
           {CURRENCY} {product.price.toFixed(2)}
-        </p>
+        </p> */}
 
         {/* View Product */}
         <a
