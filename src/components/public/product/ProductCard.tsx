@@ -51,7 +51,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         <a
           href={product.productUrl}
           rel="noopener noreferrer"
-          className="mt-auto mt-3 inline-flex min-h-8 w-full items-center justify-center gap-1 rounded-lg bg-[#E6791E] px-2 py-2 text-[10px] font-bold text-white transition-colors hover:bg-[#E06F0C] sm:mt-4 sm:min-h-10 sm:gap-2 sm:px-3 sm:text-sm"
+          className="mt-3 inline-flex min-h-8 w-full items-center justify-center gap-1 rounded-lg bg-[#E6791E] px-2 py-2 text-[10px] font-bold text-white transition-colors hover:bg-[#E06F0C] sm:mt-4 sm:min-h-10 sm:gap-2 sm:px-3 sm:text-sm"
         >
           View Product
           <ArrowUpRight className="size-3 sm:size-4" />
