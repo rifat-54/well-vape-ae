@@ -85,7 +85,7 @@ export default function Navbar() {
 
           <SheetContent
             side="right"
-            className="w-[280px] border-white/10 bg-[#111111] text-white sm:w-[350px]"
+             className="w-[280px] border-white/10 bg-[#111111] text-white sm:w-[350px] [&>button]:text-black"
           >
             <SheetTitle className="mt-4 mb-8 ml-4 text-left">
               <Image
