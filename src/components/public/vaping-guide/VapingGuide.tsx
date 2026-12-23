@@ -82,9 +82,9 @@ export default function VapingGuides() {
                 </div>
 
                 {/* Decorative Arrow */}
-                <div className="mt-1 flex size-9 shrink-0 items-center justify-center rounded-full border border-gray-200 text-[#374151] transition-all duration-300 group-hover:border-[#E6791E] group-hover:bg-[#E6791E] group-hover:text-white">
+                {/* <div className="mt-1 flex size-9 shrink-0 items-center justify-center rounded-full border border-gray-200 text-[#374151] transition-all duration-300 group-hover:border-[#E6791E] group-hover:bg-[#E6791E] group-hover:text-white">
                   <ArrowUpRight className="size-4" />
-                </div>
+                </div> */}
 
               </div>
             </article>

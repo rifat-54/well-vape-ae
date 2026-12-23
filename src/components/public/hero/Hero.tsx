@@ -18,7 +18,7 @@ const features = [
   {
     icon: ShieldCheck,
     title: "Authentic",
-    description: "Genuine Products",
+    description: "Products",
   },
   {
     icon: Truck,
@@ -27,8 +27,8 @@ const features = [
   },
   {
     icon: Headphones,
-    title: "Customer",
-    description: "Support",
+    title: "24/7",
+    description: "Customer Support",
   },
 ];
 
@@ -127,7 +127,7 @@ export default function Hero() {
                 href={STORE_URL}
                 rel="noopener noreferrer"
               >
-                Shop at wellvapeuae.com
+                Place Online Order
                 <ArrowUpRight className="ml-2 size-4 shrink-0" />
               </a>
             </Button>

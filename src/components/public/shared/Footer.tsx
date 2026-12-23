@@ -1,10 +1,10 @@
+
 import Link from "next/link";
+import Image from "next/image";
 
 import {
   MapPin,
   Clock,
-  ShoppingCart,
-  ArrowUpRight,
   MessageCircle,
 } from "lucide-react";
 
@@ -13,57 +13,51 @@ import {
   SiFacebook,
   SiYoutube,
 } from "react-icons/si";
-import Image from "next/image";
-
-const STORE_URL = "https://wellvapeuae.com/";
 
 const WHATSAPP_URL = "https://wa.me/971525075332";
 
 const footerLinks = [
-  { name: "Privacy Policy", href: `${STORE_URL}privacy-policy/` },
-  { name: "Terms & Conditions", href: `${STORE_URL}terms-and-conditions/` },
+  {
+    name: "Privacy Policy",
+    href: "https://wellvapeuae.com/privacy-policy/",
+  },
+  {
+    name: "Terms & Conditions",
+    href: "https://wellvapeuae.com/terms-and-conditions/",
+  },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-[#0B0F17] text-white">
+      <div className="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:px-10 lg:py-12">
 
-      {/* Main Footer */}
-      <div className="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:px-12">
+        {/* Main Footer */}
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-12">
 
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1.1fr_1.2fr] lg:gap-8">
+          {/* Column 1: Brand */}
+          <div>
+            <Link href="/" className="mb-4 inline-flex w-fit">
+              <Image
+                src="/images/well-vape-logo.webp"
+                alt="Well Vape Logo"
+                width={155}
+                height={45}
+                priority
+                className="h-auto w-[130px] sm:w-[150px]"
+              />
+            </Link>
 
-          {/* Brand Information */}
-          <div className="flex flex-col">
-
-            <Link href="/" className="mb-4 inline-flex w-fit items-center gap-2">
-
-        {/* Logo */}
-        
-          <Image
-            src="/images/well-vape-logo.webp"
-            alt="Well Vape Logo"
-            width={155}
-            height={45}
-            priority
-            className="h-auto w-[125px] sm:w-[150px]"
-          />
-        </Link>
-
-            
-
-            <p className="max-w-[280px] text-sm leading-6 text-gray-400">
+            <p className="max-w-[300px] text-sm leading-7 text-gray-400">
               Your local vape store in Ajman, UAE. Offering authentic
               vape products, trusted brands and reliable service.
             </p>
-
           </div>
 
-          {/* Store Location */}
-          <div className="border-t border-white/10 pt-6 sm:border-t-0 sm:pt-0 lg:border-l lg:border-white/15 lg:pl-7">
+          {/* Column 2: Store Location */}
+          <div className="border-t border-white/10 pt-6 sm:border-t-0 sm:pt-0 lg:border-l lg:border-white/10 lg:pl-10">
 
             <div className="flex items-start gap-3">
-
               <MapPin className="mt-1 size-5 shrink-0 text-[#E6791E]" />
 
               <div>
@@ -75,13 +69,12 @@ export default function Footer() {
                   Ajman, United Arab Emirates
                 </p>
               </div>
-
             </div>
 
             {/* WhatsApp */}
             <a
               href={WHATSAPP_URL}
-              
+              target="_blank"
               rel="noopener noreferrer"
               className="mt-5 flex w-fit items-center gap-3 transition-colors hover:text-[#E6791E]"
             >
@@ -100,11 +93,11 @@ export default function Footer() {
 
           </div>
 
-          {/* Store Hours */}
-          <div className="border-t border-white/10 pt-6 sm:border-t-0 sm:pt-0 lg:border-l lg:border-white/15 lg:pl-7">
+          {/* Column 3: Store Hours & Social Media */}
+          <div className="border-t border-white/10 pt-6 sm:col-span-2 sm:border-t-0 sm:pt-0 lg:col-span-1 lg:border-l lg:border-white/10 lg:pl-10">
 
+            {/* Store Hours */}
             <div className="flex items-start gap-3">
-
               <Clock className="mt-1 size-5 shrink-0 text-[#E6791E]" />
 
               <div>
@@ -113,53 +106,15 @@ export default function Footer() {
                 </h3>
 
                 <p className="mt-1 text-sm leading-6 text-gray-400">
-                  Sat – Thu: 10:00 AM – 10:00 PM
+                  Open 24 Hours
                   <br />
-                  Friday: 4:00 PM – 10:00 PM
+                  7 Days a Week
                 </p>
               </div>
-
             </div>
-
-          </div>
-
-          {/* Online Store */}
-          <div className="border-t border-white/10 pt-6 sm:col-span-2 sm:border-t-0 sm:pt-0 lg:col-span-1 lg:border-l lg:border-white/15 lg:pl-7">
-
-            <a
-              href={STORE_URL}
-              
-              rel="noopener noreferrer"
-              className="flex items-start gap-3 transition-colors hover:text-[#E6791E]"
-            >
-
-              <ShoppingCart className="mt-1 size-5 shrink-0 text-[#E6791E]" />
-
-              <div>
-                <h3 className="text-sm font-bold">
-                  Visit Our Online Store
-                </h3>
-
-                <p className="mt-1 flex items-center gap-1 text-sm text-gray-400">
-                  wellvapeuae.com
-                  <ArrowUpRight className="size-3" />
-                </p>
-              </div>
-
-            </a>
 
             {/* Social Media */}
             <div className="mt-6 flex items-center gap-4">
-
-              <a
-                href={WHATSAPP_URL}
-                
-                rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                className="transition-colors hover:text-[#E6791E]"
-              >
-                <MessageCircle className="size-5" />
-              </a>
 
               <a
                 href="https://www.instagram.com/wellvapeuae"
@@ -191,27 +146,35 @@ export default function Footer() {
                 <SiYoutube className="size-5" />
               </a>
 
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                className="transition-colors hover:text-[#E6791E]"
+              >
+                <MessageCircle className="size-5" />
+              </a>
+
             </div>
 
           </div>
 
         </div>
 
-        {/* Copyright and Legal Links */}
-        <div className="mt-9 flex flex-col gap-4 border-t border-white/15 pt-5 text-xs text-gray-400 sm:flex-row sm:items-center sm:justify-between">
+        {/* Copyright & Legal Links */}
+        <div className="mt-9 flex flex-col gap-4 border-t border-white/10 pt-5 text-xs text-gray-400 sm:flex-row sm:items-center sm:justify-between">
 
-          <p>
+          <p className="text-center sm:text-left">
             © {new Date().getFullYear()} Well Vape. All Rights Reserved.
           </p>
 
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
 
             {footerLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                
-                rel="noopener noreferrer"
                 className="transition-colors hover:text-[#E6791E]"
               >
                 {link.name}
