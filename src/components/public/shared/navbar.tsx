@@ -1,16 +1,16 @@
 "use client"
 
-import Link from "next/link"
+import { ArrowUpRight, Menu, ShoppingCart } from "lucide-react"
 import Image from "next/image"
-import { Menu, ShoppingCart, ArrowUpRight } from "lucide-react"
+import Link from "next/link"
 
 import { Button } from "@/components/ui/button"
 import {
   Sheet,
-  SheetContent,
-  SheetTrigger,
   SheetClose,
+  SheetContent,
   SheetTitle,
+  SheetTrigger,
 } from "@/components/ui/sheet"
 
 const navigation = [
@@ -64,7 +64,7 @@ export default function Navbar() {
           >
             <a href={STORE_URL} rel="noopener noreferrer">
               <ShoppingCart className="mr-2 size-4" />
-              Visit Our Online Store
+              Visit Online Store
               <ArrowUpRight className="ml-2 size-4" />
             </a>
           </Button>
@@ -85,7 +85,7 @@ export default function Navbar() {
 
           <SheetContent
             side="right"
-             className="w-[280px] border-white/10 bg-[#111111] text-white sm:w-[350px] [&>button]:text-black"
+            className="w-[280px] border-white/10 bg-[#111111] text-white sm:w-[350px] [&>button]:text-black"
           >
             <SheetTitle className="mt-4 mb-8 ml-4 text-left">
               <Image

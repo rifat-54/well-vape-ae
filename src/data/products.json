@@ -1,9 +1,9 @@
 {
   "categories": [
     {
-      "id": "disposable",
-      "name": "Disposable",
-      "description": "Product listings in the Disposable category.",
+      "id": "disposables",
+      "name": "Disposables",
+      "description": "A range of disposable vape devices featuring different designs, product specifications, flavour options and nicotine strengths.",
       "viewAllUrl": "https://wellvapeuae.com/disposable-vapes/",
       "products": [
         {
@@ -73,9 +73,9 @@
       ]
     },
     {
-      "id": "pod-kit",
-      "name": "Pod Kit",
-      "description": "Product listings in the Pod Kit category.",
+      "id": "pod-kits",
+      "name": "Pod Kits",
+      "description": "An overview of pod kit devices, including different designs, device features, specifications and compatible pod options.",
       "viewAllUrl": "https://wellvapeuae.com/vape-pod-kit-devices/",
       "products": [
         {
@@ -113,9 +113,9 @@
       ]
     },
     {
-      "id": "e-liquid",
-      "name": "E-liquid",
-      "description": "Product listings in the E-liquid category.",
+      "id": "e-liquids",
+      "name": "E-liquids",
+      "description": "A range of e-liquids featuring different flavour profiles, bottle sizes, ingredients and nicotine strengths.",
       "viewAllUrl": "https://wellvapeuae.com/e-liquids/",
       "products": [
         {
@@ -155,7 +155,7 @@
     {
       "id": "nicotine-pouches",
       "name": "Nicotine Pouches",
-      "description": "Product listings in the Nicotine Pouches category.",
+      "description": "An overview of nicotine pouches in different flavours, nicotine strengths, pouch formats and product sizes.",
       "viewAllUrl": "https://wellvapeuae.com/nicotine-pouches/",
       "products": [
         {
