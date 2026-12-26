@@ -1,18 +1,17 @@
-
-import Image from "next/image";
-import Link from "next/link";
+import Image from "next/image"
+import Link from "next/link"
 
 import {
   ArrowDown,
   ArrowUpRight,
-  Truck,
-  ShieldCheck,
   Headphones,
-} from "lucide-react";
+  ShieldCheck,
+  Truck,
+} from "lucide-react"
 
-import { Button } from "@/components/ui/button";
+import { Button } from "@/components/ui/button"
 
-const STORE_URL = "https://wellvapeuae.com/";
+const STORE_URL = "https://wellvapeuae.com/"
 
 const features = [
   {
@@ -30,7 +29,7 @@ const features = [
     title: "24/7",
     description: "Customer Support",
   },
-];
+]
 
 export default function Hero() {
   return (
@@ -79,35 +78,34 @@ export default function Hero() {
       {/* =================================
           HERO CONTENT
       ================================= */}
-      <div className="relative z-10 mx-auto w-full max-w-[1700px] px-5 pb-10 pt-2 md:px-8 md:py-24 lg:px-12 xl:px-16">
-
+      <div className="relative z-10 mx-auto w-full max-w-[1700px] px-5 pt-2 pb-10 md:px-8 md:py-24 lg:px-12 xl:px-16">
         <div className="max-w-[650px]">
-
           {/* Eyebrow */}
-          <p className="mb-3 text-[10px] font-bold uppercase tracking-[2px] text-gray-300 sm:text-sm sm:tracking-[2.5px]">
+          <p className="mb-3 text-[10px] font-bold tracking-[2px] text-gray-300 uppercase sm:text-sm sm:tracking-[2.5px]">
             The Official Site of Well Vape
           </p>
 
           {/* Heading */}
-          <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
+          <h1 className="text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
             Well Vape
           </h1>
 
           {/* Subtitle */}
-          <h2 className="mt-2 text-2xl font-extrabold leading-tight text-[#E6791E] sm:text-3xl md:mt-3 md:text-4xl lg:text-[44px]">
-            Your Vape Store in Ajman
+          <h2 className="mt-2 text-2xl leading-tight font-extrabold text-[#E6791E] sm:text-3xl md:mt-3 md:text-4xl lg:text-[44px]">
+            A UAE Vape Retailer Built on Quality and Trust
           </h2>
 
           {/* Description */}
           <p className="mt-4 max-w-[510px] text-[13px] leading-6 text-gray-200 sm:text-base sm:leading-7 md:mt-6">
-            A trusted vape store in Ajman offering a wide range of
-            authentic vape devices, disposable vapes, pod kits,
-            e-liquids and accessories from leading global brands.
+            Based in Ajman, Well Vape offers a wide range of vape devices,
+            disposable vapes, pod kits, e-liquids and accessories from leading
+            international brands. Our official website presents our business,
+            product range and retail services with useful information for
+            customers throughout the UAE.
           </p>
 
           {/* CTA Buttons */}
           <div className="mt-6 flex w-full flex-col gap-3 min-[420px]:flex-row md:mt-8">
-
             <Button
               asChild
               className="h-12 w-full rounded-lg bg-[#E6791E] px-5 text-sm font-bold text-white hover:bg-[#E06F0C] min-[420px]:w-auto md:px-6"
@@ -123,22 +121,17 @@ export default function Hero() {
               variant="outline"
               className="h-12 w-full rounded-lg border-white/40 bg-transparent px-5 text-sm font-semibold text-white hover:border-[#E6791E] hover:bg-white/10 hover:text-white min-[420px]:w-auto md:px-6"
             >
-              <a
-                href={STORE_URL}
-                rel="noopener noreferrer"
-              >
+              <a href={STORE_URL} rel="noopener noreferrer">
                 Place Online Order
                 <ArrowUpRight className="ml-2 size-4 shrink-0" />
               </a>
             </Button>
-
           </div>
 
           {/* Features */}
           <div className="mt-8 grid max-w-[490px] grid-cols-3 gap-2 border-t border-white/20 pt-5 sm:gap-5 md:mt-10 md:pt-6">
-
             {features.map((feature) => {
-              const Icon = feature.icon;
+              const Icon = feature.icon
 
               return (
                 <div
@@ -157,12 +150,11 @@ export default function Hero() {
                     </p>
                   </div>
                 </div>
-              );
+              )
             })}
-
           </div>
         </div>
       </div>
     </section>
-  );
+  )
 }

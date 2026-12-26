@@ -1,20 +1,11 @@
+import Image from "next/image"
+import Link from "next/link"
 
-import Link from "next/link";
-import Image from "next/image";
+import { Clock, MapPin, MessageCircle } from "lucide-react"
 
-import {
-  MapPin,
-  Clock,
-  MessageCircle,
-} from "lucide-react";
+import { SiFacebook, SiInstagram, SiYoutube } from "react-icons/si"
 
-import {
-  SiInstagram,
-  SiFacebook,
-  SiYoutube,
-} from "react-icons/si";
-
-const WHATSAPP_URL = "https://wa.me/971525075332";
+const WHATSAPP_URL = "https://wa.me/971505523700"
 
 const footerLinks = [
   {
@@ -25,16 +16,14 @@ const footerLinks = [
     name: "Terms & Conditions",
     href: "https://wellvapeuae.com/terms-and-conditions/",
   },
-];
+]
 
 export default function Footer() {
   return (
     <footer className="bg-[#0B0F17] text-white">
       <div className="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:px-10 lg:py-12">
-
         {/* Main Footer */}
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-12">
-
           {/* Column 1: Brand */}
           <div>
             <Link href="/" className="mb-4 inline-flex w-fit">
@@ -49,21 +38,19 @@ export default function Footer() {
             </Link>
 
             <p className="max-w-[300px] text-sm leading-7 text-gray-400">
-              Your local vape store in Ajman, UAE. Offering authentic
-              vape products, trusted brands and reliable service.
+              An established vape retailer in Ajman, UAE, offering a curated
+              selection of authentic products from leading global brands with a
+              commitment to quality and professional service.
             </p>
           </div>
 
           {/* Column 2: Store Location */}
           <div className="border-t border-white/10 pt-6 sm:border-t-0 sm:pt-0 lg:border-l lg:border-white/10 lg:pl-10">
-
             <div className="flex items-start gap-3">
               <MapPin className="mt-1 size-5 shrink-0 text-[#E6791E]" />
 
               <div>
-                <h3 className="text-sm font-bold">
-                  Store Location
-                </h3>
+                <h3 className="text-sm font-bold">Store Location</h3>
 
                 <p className="mt-1 text-sm leading-6 text-gray-400">
                   Ajman, United Arab Emirates
@@ -81,41 +68,31 @@ export default function Footer() {
               <MessageCircle className="size-5 shrink-0 text-[#E6791E]" />
 
               <div>
-                <p className="text-sm font-bold">
-                  WhatsApp
-                </p>
+                <p className="text-sm font-bold">WhatsApp</p>
 
-                <p className="mt-1 text-sm text-gray-400">
-                  +971 52 507 5332
-                </p>
+                <p className="mt-1 text-sm text-gray-400">+971 50 552 3700</p>
               </div>
             </a>
-
           </div>
 
           {/* Column 3: Store Hours & Social Media */}
           <div className="border-t border-white/10 pt-6 sm:col-span-2 sm:border-t-0 sm:pt-0 lg:col-span-1 lg:border-l lg:border-white/10 lg:pl-10">
-
             {/* Store Hours */}
             <div className="flex items-start gap-3">
               <Clock className="mt-1 size-5 shrink-0 text-[#E6791E]" />
 
               <div>
-                <h3 className="text-sm font-bold">
-                  Store Hours
-                </h3>
+                <h3 className="text-sm font-bold">Store Hours</h3>
 
                 <p className="mt-1 text-sm leading-6 text-gray-400">
                   Open 24 Hours
-                  <br />
-                  7 Days a Week
+                  <br />7 Days a Week
                 </p>
               </div>
             </div>
 
             {/* Social Media */}
             <div className="mt-6 flex items-center gap-4">
-
               <a
                 href="https://www.instagram.com/wellvapeuae"
                 target="_blank"
@@ -155,22 +132,17 @@ export default function Footer() {
               >
                 <MessageCircle className="size-5" />
               </a>
-
             </div>
-
           </div>
-
         </div>
 
         {/* Copyright & Legal Links */}
         <div className="mt-9 flex flex-col gap-4 border-t border-white/10 pt-5 text-xs text-gray-400 sm:flex-row sm:items-center sm:justify-between">
-
           <p className="text-center sm:text-left">
             © {new Date().getFullYear()} Well Vape. All Rights Reserved.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-
             {footerLinks.map((link) => (
               <a
                 key={link.name}
@@ -181,15 +153,10 @@ export default function Footer() {
               </a>
             ))}
 
-            <span className="text-gray-500">
-              Age Restriction (18+)
-            </span>
-
+            <span className="text-gray-500">Age Restriction (18+)</span>
           </div>
-
         </div>
-
       </div>
     </footer>
-  );
+  )
 }
